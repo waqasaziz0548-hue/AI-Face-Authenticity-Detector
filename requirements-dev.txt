@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7.4
+# Provides a real, bundled face photo (astronaut) for face-detection tests
+scikit-image>=0.21

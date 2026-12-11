@@ -1,0 +1,38 @@
+2026-12-09 13:28:20,821 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 13:28:21,122 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 13:28:22,611 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-09 13:28:22,612 WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 13:28:23,022 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 13:28:24,100 INFO app.core.ai_classifier: Model umm-maybe/AI-image-detector loaded on cpu
+2026-12-09 13:28:26,174 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/commits/main "HTTP/1.1 200 OK"
+2026-12-09 13:28:26,818 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-09 13:28:29,182 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/commits/refs%2Fpr%2F4 "HTTP/1.1 200 OK"
+2026-12-09 13:28:29,445 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/refs%2Fpr%2F4/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-09 13:28:29,860 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/refs%2Fpr%2F4/model.safetensors "HTTP/1.1 302 Found"
+2026-12-09 13:28:30,257 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/xet-read-token/2d342e5ebb6296e1a1d5ef574e5fb252c933c042 "HTTP/1.1 200 OK"
+2026-12-09 18:22:56,954 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 18:22:57,378 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 18:22:58,833 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-09 18:22:58,835 WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 18:22:59,295 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 18:23:00,058 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/commits/main "HTTP/1.1 200 OK"
+2026-12-09 18:23:00,419 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-09 18:23:00,691 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/commits/refs%2Fpr%2F4 "HTTP/1.1 200 OK"
+2026-12-09 18:23:00,992 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/refs%2Fpr%2F4/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-09 18:23:01,341 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/refs%2Fpr%2F4/model.safetensors "HTTP/1.1 302 Found"
+2026-12-09 18:23:02,029 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/xet-read-token/2d342e5ebb6296e1a1d5ef574e5fb252c933c042 "HTTP/1.1 200 OK"
+2026-12-09 18:23:03,618 INFO app.core.ai_classifier: Model umm-maybe/AI-image-detector loaded on cpu
+2026-12-09 21:05:48,036 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 21:05:48,677 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 21:05:50,186 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-09 21:05:51,071 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"
+2026-12-09 21:05:51,704 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/commits/main "HTTP/1.1 200 OK"
+2026-12-09 21:05:52,002 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-09 21:05:52,302 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/commits/refs%2Fpr%2F4 "HTTP/1.1 200 OK"
+2026-12-09 21:05:52,724 INFO app.core.ai_classifier: Model umm-maybe/AI-image-detector loaded on cpu
+2026-12-09 21:05:53,573 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/refs%2Fpr%2F4/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-09 21:05:53,574 WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 21:05:53,843 INFO httpx2: HTTP Request: HEAD https://huggingface.co/umm-maybe/AI-image-detector/resolve/refs%2Fpr%2F4/model.safetensors "HTTP/1.1 302 Found"
+2026-12-09 21:05:54,793 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector/xet-read-token/2d342e5ebb6296e1a1d5ef574e5fb252c933c042 "HTTP/1.1 200 OK"
+2026-12-12 01:41:13,906 INFO httpx2: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-12 01:41:14,634 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/umm-maybe/AI-image-detector "HTTP/1.1 200 OK"

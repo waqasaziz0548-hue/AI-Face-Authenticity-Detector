@@ -1,0 +1,12 @@
+# Runtime dependencies (tested target: Python 3.10 - 3.12, Windows 10/11)
+customtkinter>=5.2.2
+# OpenCV 5.x no longer ships the Haar cascade files used by the default face detector, so stay on 4.x.
+opencv-python>=4.8,<5
+pillow>=10.0
+numpy>=1.24,<2.3
+matplotlib>=3.7
+reportlab>=4.0
+torch>=2.1
+transformers>=4.38
+# Optional drag-and-drop support (the app falls back to the file dialog if missing)
+tkinterdnd2>=0.3.0
